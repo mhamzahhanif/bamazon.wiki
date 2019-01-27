@@ -1,0 +1,1 @@
+![Bamazon2](![](https://github.com/mhamzahhanif/bamazon/blob/master/Screenshots/2-displayingProducts.PNG))
