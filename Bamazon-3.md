@@ -1,0 +1,1 @@
+![Bamazon3](https://github.com/mhamzahhanif/bamazon/blob/master/Screenshots/3-bamazonFinal.PNG)
